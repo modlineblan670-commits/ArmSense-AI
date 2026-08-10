@@ -1,0 +1,19 @@
+# ArmSense AI — Edge TinyML Controller
+
+An ultra-lightweight TinyML gesture and voice command control system optimized for Arm architectures (Arm64 & Cortex-M).
+
+## Features
+- **On-Device Intelligence:** Runs 100% offline without sending data to the cloud, ensuring total user privacy.
+- **Ultra-Low Latency:** Sub-10ms execution time powered by INT8 quantization.
+- **Energy Efficient:** Designed for low-power operation on battery-operated microcontrollers and edge chips.
+
+## Tech Stack & Architecture
+- **Language:** Python
+- **Model Format:** Quantized TFLite (`.tflite`)
+- **Target Hardware:** Arm Cortex-M, Arm64 / ARMv8 / ARMv9 architectures
+
+## QuickStart Guide
+
+1. Clone this repository:
+   ```bash
+   git clone [https://github.com/YOUR_USERNAME/ArmSense-AI.git](https://github.com/YOUR_USERNAME/ArmSense-AI.git)
